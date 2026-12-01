@@ -17,8 +17,6 @@ README.md                    使用说明
 
 把 `text-polish/` 放进项目的 `.trae/skills/` 目录，或者把 `text-polish.zip` 解压到 `.trae/skills/`。
 
-仓库内的 `.trae/skills/text-polish` 是指向根目录 `text-polish/` 的软链接，本地可直接生效。
-
 ## 使用
 
 让 AI 润色、改写、优化或精简某段文字即可触发，例如：
