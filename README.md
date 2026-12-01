@@ -6,9 +6,15 @@
 
 ```
 text-polish/                 技能本体
-├── SKILL.md                 润色流程、硬性规则、输出格式
+├── SKILL.md                 触发条件、工作流程、硬性规则
 └── references/
-    └── banned-words.md      禁用词与替换建议，可持续追加
+    ├── banned-words.md      禁用词索引与维护约定
+    ├── examples.md          改写示例
+    └── words/
+        ├── ai-flavor.md     AI 腔、空心词
+        ├── hype.md          浮夸吹嘘
+        ├── cliches.md       套话开场与收尾
+        └── punctuation.md   标点黑名单
 text-polish.zip              可直接导入的压缩包
 README.md                    使用说明
 ```
@@ -36,7 +42,11 @@ README.md                    使用说明
 
 ## 扩展
 
-新增禁用词时，按分类追加到 `text-polish/references/banned-words.md`。规则有调整时，同步修改 `text-polish/SKILL.md` 的「硬性规则」。
+新增禁用词时，按分类追加到 `text-polish/references/words/<分类>.md`，词条保持「禁用词 | 替换建议 | 说明」三列。
+
+新增分类时，新建 `words/` 下的文件，并在 `banned-words.md` 索引和 `SKILL.md` 的参考文件表中登记。
+
+规则有调整时，同步修改 `SKILL.md` 的「硬性规则」，并在 `examples.md` 补一组正反例。
 
 修改后重新打包：
 
